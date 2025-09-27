@@ -1,0 +1,14 @@
+/.husky
+/.vitepress
+/.vscode
+/demo
+/dist
+/docs
+/eslint.config.mjs
+/node_modules
+/package.json
+/pnpm-lock.yaml
+/tsconfig.json
+/uno.config.ts
+/vite.config.ts
+/vite.config.ts.timestamp-1758969322134-24f3a6b346231.mjs
